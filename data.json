@@ -1,0 +1,107 @@
+[
+    {
+        "nome": "Ghost of Tsushima",
+        "descricao": "Jin Sakai, é um dos últimos samurais sobreviventes, que deve abandonar as honradas tradições de seu clã e dominar o caminho furtivo do 'Fantasma' para proteger seu povo e libertar a ilha de Tsushima do domínio do implacável general Khotun Khan.",
+        "link": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice__GOTY_Edition/?l=portuguese"
+    },
+    {
+        "nome": "Sekiro: Shadows Die Twice",
+        "descricao": "Sekiro, o 'Lobo de Um Braço Só', é um shinobi desonrado, cuja missão é resgatar seu jovem mestre, o Herdeiro Divino, de um clã Ashina em decadência, utilizando sua prótese Shinobi e o poder da ressurreição.",
+        "link": "https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice__GOTY_Edition/"
+    },
+    {
+        "nome": "Red Dead Redemption 2",
+        "descricao": "Arthur Morgan é um pistoleiro veterano da gangue Van der Linde, cuja missão é sobreviver ao fim do estilo de vida fora da lei no Velho Oeste, enquanto equilibra sua lealdade ao líder Dutch com seus valores morais, tentando proteger sua família de foras da lei.",
+        "link": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
+    },
+    {
+        "nome": "Cyberpunk",
+        "descricao": "V é um(a) mercenário(a) de Night City, cuja missão é roubar um implante biotecnológico experimental contendo a consciência de Johnny Silverhand, uma lenda do rock. V deve salvar sua própria vida e alma antes que o implante o destrua por completo.",
+        "link": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+    },
+    {
+        "nome": "Black Myth Wukong",
+        "descricao": "Wukong é o Macaco, um ser com poderes divinos inspirado na lenda chinesa, cuja missão é embarcar em uma jornada épica para enfrentar demônios e desvendar a verdade de um passado glorioso.",
+        "link": "https://store.steampowered.com/app/2358720/Black_Myth_Wukong/"
+    },
+    {
+        "nome": "Resident evil 4",
+        "descricao": "Leon S. Kennedy é um agente do governo enviado à Espanha, cuja missão é resgatar Ashley Graham, a filha do Presidente, enfrentando uma seita rural fanática e as criaturas infectadas pelo parasita Las Plagas.",
+        "link": "https://store.steampowered.com/app/2050650/Resident_Evil_4/"
+    },
+    {
+        "nome": "The Last of Us",
+        "descricao": "Joel Miller é um sobrevivente, cuja missão é escoltar a jovem Ellie pelos EUA para que ela possa ser a cura para a praga fúngica que devastou o mundo, protegendo-a de infectados e hostis.",
+        "link": "https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/"
+    },
+    {
+        "nome": "The Last of Us pt.2",
+        "descricao": "Ellie é uma sobrevivente, cuja missão é deixar sua vida segura e embarcar em uma violenta jornada de vingança em Seattle, buscando justiça após um trauma brutal.",
+        "link": "https://store.steampowered.com/app/2531310/The_Last_of_Us_Parte_II_Remastered/"
+    },
+    {
+        "nome": "Spider Man",
+        "descricao": "Peter Parker é o Homem-Aranha, cuja missão é proteger Nova York de uma nova onda de vilões enquanto equilibra sua vida pessoal e responsabilidades como super-herói.",
+        "link": "https://store.steampowered.com/app/1817070/Marvels_SpiderMan_Remastered/"
+    },
+    {
+        "nome": "Dark Souls",
+        "descricao": "O Escolhido Morto-Vivo é um ser amaldiçoado, cuja missão é escapar do Asilo dos Mortos-Vivos, tocar os Sinos do Despertar e acender a Primeira Chama, definindo o destino da Era do Fogo e dos próprios deuses.",
+        "link": "https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/"
+    },
+    {
+        "nome": "Dark Souls II",
+        "descricao": "O Maculado (The Bearer of the Curse) é um humano amaldiçoado, cuja missão é viajar até o reino de Drangleic, buscar o Rei Vendrick e absorver almas suficientes para quebrar a maldição da Undead e assumir o Trono do Desejo.",
+        "link": "https://store.steampowered.com/app/236430/DARK_SOULS_II/"
+    },
+    {
+        "nome": "Dark Souls III",
+        "descricao": "O Campeão das Cinzas é um Morto-Vivo falho, cuja missão é caçar e derrotar os Lordes da Cinza que abandonaram seus deveres, devolver suas cinzas aos tronos e, finalmente, enfrentar o Juízo Final para reacender a Primeira Chama e perpetuar a Era do Fogo.",
+        "link": "https://store.steampowered.com/app/374320/DARK_SOULS_III/"
+    },
+    {
+        "nome": "The Witcher 3: Wild Hunt",
+        "descricao": "Geralt de Rívia, um caçador de monstros conhecido como bruxo, viaja por um continente em guerra para encontrar a Criança da Profecia enquanto enfrenta monstros, intrigas políticas e escolhas morais complexas.",
+        "link": "https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/"
+    },
+    {
+        "nome": "Elden Ring",
+        "descricao": "Um mundo aberto criado por FromSoftware e George R. R. Martin, repleto de chefes desafiadores, exploração profunda e uma mitologia misteriosa onde o jogador busca tornar-se o Elden Lord.",
+        "link": "https://store.steampowered.com/app/1245620/ELDEN_RING/"
+    },
+    {
+        "nome": "Doom Eternal",
+        "descricao": "O Doom Slayer retorna para enfrentar as hordas do inferno em um frenético shooter em primeira pessoa que mistura velocidade, precisão e combate brutal.",
+        "link": "https://store.steampowered.com/app/782330/DOOM_Eternal/"
+    },
+    {
+        "nome": "Monster Hunter Rise",
+        "descricao": "Caçadores viajam a regiões inspiradas no folclore japonês para enfrentar monstros gigantes, forjar equipamentos e cooperar com outros jogadores em batalhas épicas.",
+        "link": "https://store.steampowered.com/app/1446780/Monster_Hunter_Rise/"
+    },
+    {
+        "nome": "Hades",
+        "descricao": "Zagreus, filho de Hades, tenta escapar do submundo enfrentando criaturas mitológicas e recebendo ajuda dos deuses do Olimpo, em uma jornada roguelike de combate e descobertas.",
+        "link": "https://store.steampowered.com/app/1145360/Hades/"
+    },
+    {
+        "nome": "Hollow Knight",
+        "descricao": "Um cavaleiro solitário explora as ruínas subterrâneas de Hallownest, enfrentando inimigos e chefes enquanto desvenda os segredos de uma antiga civilização em decadência.",
+        "link": "https://store.steampowered.com/app/367520/Hollow_Knight/"
+    },
+    {
+        "nome": "God of War",
+        "descricao": "Kratos e seu filho Atreus embarcam em uma jornada através dos reinos da mitologia nórdica, enfrentando deuses e monstros enquanto confrontam seu passado e ensinam lições de sobrevivência.",
+        "link": "https://store.steampowered.com/app/1593500/God_of_War/"
+    },
+    {
+        "nome": "Silent Hill 2",
+        "descricao": "Silent Hill 2 é um clássico do survival horror que acompanha James Sunderland enquanto ele investiga uma misteriosa carta da sua falecida esposa na sombria cidade de Silent Hill, num jogo célebre por sua atmosfera perturbadora e enredo psicológico.",
+        "link": "https://store.steampowered.com/app/2124490/SILENT_HILL_2/"
+    },
+    {
+        "nome": "God of War Ragnarök",
+        "descricao": "Kratos é um deus grego exilado e pai, cuja missão é viajar pelos Nove Reinos Nórdicos com seu filho, Atreus, para tentar impedir a profecia do Ragnarök, enfrentando deuses Aesir e forjando um novo futuro para si mesmos",
+        "link": "https://store.steampowered.com/app/2322010/God_of_War_Ragnark/"
+    }
+]

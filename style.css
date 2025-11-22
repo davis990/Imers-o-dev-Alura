@@ -1,0 +1,220 @@
+/* Importa fontes externas do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&family=Major+Mono+Display&display=swap');
+
+/* Variáveis globais de cores e temas */
+:root{
+    --bg: #121214; /* cor de fundo principal da página */
+    --primary: #81abee; /* cor primária usada em links e botões */
+    --muted: #9aa0a6; /* cor secundária/menos destacada */
+    --text: #e8eaed; /* cor do texto principal */
+}
+
+/* Reset básico e box-sizing para todo o documento */
+*{
+    box-sizing:border-box; /* inclui padding e border na largura/altura */
+    margin:0;              /* remove margens padrão dos elementos */
+    padding:0              /* remove padding padrão dos elementos */
+}
+
+/* Estilos globais do body */
+body{
+    background:var(--bg); /* define cor de fundo usando a variável */
+    color:var(--text); /* define cor do texto usando a variável */
+    font-family: "Quicksand", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; /* tipografia padrão */
+    -webkit-font-smoothing:antialiased; /* suaviza fontes no WebKit */
+}
+
+/* Cabeçalho principal - layout e posicionamento */
+header#site-header{
+    display:flex; /* usa flexbox para alinhar conteúdo horizontalmente */
+    align-items:center; /* alinha itens verticalmente ao centro */
+    justify-content:space-between; /* espaço entre título e pesquisa */
+    gap:1rem; /* espaçamento entre elementos filhos */
+    padding:1rem; /* espaçamento interno do header */
+    border-bottom:1px solid rgba(255,255,255,0.03); /* linha sutil inferior */
+    position:sticky; /* mantém o header visível ao rolar a página */
+    top:0; /* posição fixa ao topo quando sticky */
+    background:var(--bg); /* fundo igual ao body para continuidade */
+    z-index:20 /* garante que o header fique acima de outros elementos */
+}
+
+/* Links dentro do header não exibem sublinhado */
+header a{
+    text-decoration:none /* remove sublinhado de links */
+}
+
+/* Estilo do título do site */
+.siteTilulo{
+    font-size:2.5rem; /* tamanho grande para o título */
+    font-weight:600; /* peso da fonte */
+    background: linear-gradient(to right, #ff3e3e, #0000ff); /* gradiente aplicado ao texto */
+    background-clip: text; /* faz o gradiente preencher o texto */
+    -webkit-background-clip: text; /* compatibilidade WebKit */
+    color: transparent; /* torna o texto transparente para revelar o gradiente */
+    -webkit-text-fill-color: transparent; /* compatibilidade WebKit */
+    font-family: "Iceberg", sans-serif; /* fonte diferente para destaque */
+}
+
+/* Contêiner da pesquisa (input + botão) */
+.Pesquisar {
+    display:flex; /* alinha input e botão em linha */
+    margin: 0px auto; /* centraliza horizontalmente quando possível */
+}
+
+/* Input de pesquisa */
+.Pesquisa{
+    padding:.5rem .75rem; /* espaçamento interno do input */
+    border-radius:8px; /* cantos arredondados */
+    border:1px solid rgba(255,255,255,0.06); /* borda sutil */
+    background:transparent; /* fundo transparente para combinar com header */
+    color:var(--text); /* cor do texto do input */
+    width:420px; /* largura fixa do campo de pesquisa */
+    font-size:1.2rem; /* tamanho da fonte no input */
+}
+
+/* Botão de pesquisa */
+.pesquisa-btn{
+    padding:.45rem .75rem; /* espaçamento interno do botão */
+    border-radius:8px; /* cantos arredondados */
+    border:none; /* sem borda visível */
+    background:transparent; /* fundo transparente para estilo minimalista */
+    color:#e9f5ff; /* cor do texto do botão */
+    cursor:pointer; /* cursor de clique */
+    font-size:1.1rem; /* tamanho da fonte do botão */
+}
+
+/* Área principal do conteúdo */
+main{
+    max-width:96rem; /* largura máxima do conteúdo */
+    margin:2rem auto; /* centraliza e adiciona margem superior e inferior */
+    padding:0 1rem /* espaçamento interno lateral */
+}
+
+/* Contêiner de cards - layout flexível com quebra de linha */
+.card-container{
+    display:flex; /* utiliza flexbox para organizar cards */
+    gap:1rem; /* espaçamento entre cards */
+    flex-wrap:wrap; /* permite quebrar para a próxima linha */
+    align-items:flex-start; /* alinha cards ao topo da linha */
+    justify-content:flex-start; /* itens alinhados à esquerda */
+}
+
+/* Estilo base de cada card */
+.card{
+    background:rgba(255,255,255,0.02); /* fundo semi-transparente */
+    border:1px solid rgba(255,255,255,0.03); /* borda sutil */
+    border-radius:8px; /* cantos arredondados do card */
+    padding:1rem; /* espaçamento interno do card */
+    width: calc(33.4% - 1rem); /* largura percentual responsiva */
+    min-width:220px; /* largura mínima para manter legibilidade */
+    transition:transform .18s ease,box-shadow .18s ease; /* transições suaves */
+}
+
+/* Efeito hover dos cards */
+.card:hover{
+    transform:translateY(-6px); /* eleva o card levemente */
+    box-shadow:0 10px 30px rgba(0,0,0,0.5); /* sombra ao passar o mouse */
+    transform: scale(1.1); /* aumenta o tamanho do card */
+}
+
+/* Imagem dentro do card - classe .img alinhada ao CSS usado no JS */
+.card img.img{
+    display:block; /* imagem como bloco para respeitar largura */
+    width:100%; /* ocupa toda a largura do card */
+    height:160px; /* altura fixa para manter layout */
+    object-fit:cover; /* corta/ajusta imagem sem distorcer */
+    border-radius:6px; /* cantos levemente arredondados da imagem */
+    margin-bottom:.75rem /* espaço abaixo da imagem */
+}
+
+/* Título do card com gradiente de texto */
+.card h2{
+    font-size:1.1rem; /* tamanho do título do card */
+    background: linear-gradient(to right, #ff3e3e, #0000ff); /* gradiente aplicado ao texto */
+    background-clip: text; /* faz o gradiente preencher o texto */
+    -webkit-background-clip: text; /* compatibilidade WebKit */
+    color: transparent; /* texto fica transparente para revelar gradiente */
+    -webkit-text-fill-color: transparent; /* compatibilidade WebKit */
+    margin-bottom:.5rem /* espaço abaixo do título */
+}
+
+/* Parágrafo do card - legibilidade */
+.card p{
+    color:var(--text); /* cor do texto do parágrafo */
+    font-size:.95rem; /* tamanho da fonte */
+    line-height:1.45; /* altura de linha para leitura */
+    margin-bottom:.6rem /* espaço abaixo do parágrafo */
+}
+
+/* Link interno do card */
+.card a{
+    color:var(--primary); /* usa cor primária para destaque */
+    text-decoration:none; /* remove sublinhado */
+    font-weight:500 /* peso da fonte do link */
+}
+
+.card a:hover{
+    text-decoration:underline /* sublinha ao passar o mouse */
+}
+
+/* Contêiner do botão ver mais - alinhamento à direita */
+.ver-mais-wrap{
+    display:flex; /* usa flexbox */
+    justify-content:flex-end /* alinha conteúdo à direita */
+    ;margin-bottom:.75rem /* margem inferior para separar dos cards */
+}
+
+/* Estilo do botão ver mais */
+.ver-mais-btn{
+    background:transparent; /* fundo transparente */
+    border:none; /* sem borda */
+    color:var(--text); /* cor do texto */
+    text-decoration:underline; /* sublinhado para indicar ação */
+    cursor:pointer; /* cursor de clique */
+    padding:.25rem .5rem /* espaçamento interno do botão */
+}
+
+.ver-mais-btn:hover{
+    color:#5f5fff; /* muda a cor no hover para indicar interatividade */
+}
+
+/* Rodapé do site */
+footer#site-footer{
+    padding:1rem 0; /* espaçamento vertical */
+    border-top:1px solid rgba(255,255,255,0.03); /* linha sutil superior */
+    margin-top:2rem /* separação do conteúdo principal */
+}
+
+/* Lista de links do rodapé */
+.footer-list{
+    list-style:none; /* remove marcadores da lista */
+    display:flex; /* exibe itens em linha */
+    gap:1rem; /* espaçamento entre itens */
+    justify-content:center /* centraliza os links */
+}
+
+/* Links do rodapé */
+.footer-link{
+    color:var(--text); /* cor do link do rodapé */
+    text-decoration:none /* remove sublinhado */
+}
+.footer-link:hover{
+    text-decoration:underline; /* sublinha ao passar o mouse */
+    color: #5f5fff; /* muda cor no hover */
+}
+
+/* Media query para telas médias */
+@media (max-width:1000px){
+    .card{width:calc(50% - 1rem)} /* dois cards por linha em telas médias */
+}
+
+/* Media query para telas menores (mobile) */
+@media (max-width:680px){
+    header#site-header{
+        flex-direction:column; /* empilha os itens do header em coluna */
+        align-items:flex-start /* alinha ao início */
+    }
+    .search-input{width:92vw} /* ajusta largura do campo de busca em mobile */
+    .card{width:100%} /* cada card ocupa toda a largura em mobile */
+    main{margin-top:1rem} /* reduz margem superior em telas pequenas */
+}
